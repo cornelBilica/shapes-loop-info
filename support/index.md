@@ -2,6 +2,6 @@
 
 **Contact AA Team Studio:** [aateamstudio@gmail.com](mailto:aateamstudio@gmail.com)
 
-If you report a problem, include your device model, Android version, Shapes Loop version, and what happened. Please leave out passwords and payment details.
+If you’re reporting a problem, please describe what happened and include your device model, Android version, and Shapes Loop version if you know them.
 
 [Privacy Policy](../privacy/)
